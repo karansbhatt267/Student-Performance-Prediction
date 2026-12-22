@@ -1,0 +1,3 @@
+timestamp,student_id,student_name,study_hours,attendance,previous_marks,assignment_marks,predicted_marks,category,model
+2026-12-22 00:41:10,CE201030,bhatt vishal,5.0,78.0,72.0,70.0,77.75,Good,Linear Regression
+2026-12-22 00:43:16,CE201031,rahul gandhi,4.0,50.0,50.0,55.0,56.86,Average,Linear Regression

@@ -1,0 +1,26 @@
+{
+  "best_model": "Linear Regression",
+  "results": {
+    "Linear Regression": {
+      "MAE": 3.3536398664684297,
+      "MSE": 17.890653675286405,
+      "RMSE": 4.22973446865006,
+      "R2": 0.8719138264930276
+    },
+    "Random Forest": {
+      "MAE": 3.856771695924322,
+      "MSE": 23.471042762372416,
+      "RMSE": 4.844692225763409,
+      "R2": 0.8319616426422902
+    }
+  },
+  "train_rows": 480,
+  "test_rows": 120,
+  "total_rows": 600,
+  "features": [
+    "study_hours",
+    "attendance",
+    "previous_marks",
+    "assignment_marks"
+  ]
+}
